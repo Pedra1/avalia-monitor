@@ -68,18 +68,19 @@
     70780
   ],
   "known_links": [
-    "2003730f-a643-4598-a504-eb07a280564d",
-    "50662cde-9dbf-4a42-b123-772a2d3b8039",
-    "a542ddbf-8915-4a5d-8074-843b02a2f1f4",
-    "512f04a7-12cc-4509-bdce-2341253ecd4e",
-    "55f9e321-5369-4c75-a86f-016e21491ab0",
-    "https://link.avalia.org.br/open-link?resposta=12686&idRecurso=17097&concurso=619",
+    "5439de5d-28b8-49e0-b25a-f65b4713e457",
     "182fe519-71c7-46f1-9e57-432e8a52381c",
-    "4e348e09-d89a-4104-8723-68b87afc00f8",
-    "bf43af71-a006-4a5e-a73c-255a2ffccc3b",
-    "6e8b5492-ea7b-4979-a775-f4201b85e8aa",
     "6b19de6d-a500-464e-94ca-136d3f723dac",
-    "5439de5d-28b8-49e0-b25a-f65b4713e457"
+    "55f9e321-5369-4c75-a86f-016e21491ab0",
+    "50662cde-9dbf-4a42-b123-772a2d3b8039",
+    "bf43af71-a006-4a5e-a73c-255a2ffccc3b",
+    "a1c07a4e-736d-4c14-8e39-c9c42385a88d",
+    "2003730f-a643-4598-a504-eb07a280564d",
+    "4e348e09-d89a-4104-8723-68b87afc00f8",
+    "512f04a7-12cc-4509-bdce-2341253ecd4e",
+    "a542ddbf-8915-4a5d-8074-843b02a2f1f4",
+    "6e8b5492-ea7b-4979-a775-f4201b85e8aa",
+    "https://link.avalia.org.br/open-link?resposta=12686&idRecurso=17097&concurso=619"
   ],
   "history": [
     {
@@ -421,7 +422,18 @@
         "formularioPrincipal": false
       },
       "detected_at": "04/12/2026 08:05:56"
+    },
+    {
+      "type": "link",
+      "item": {
+        "nome": "Boletim de análise de Reserva de Vagas",
+        "url": "https://link.avalia.org.br/open-link?identificador=a1c07a4e-736d-4c14-8e39-c9c42385a88d",
+        "identificador": "a1c07a4e-736d-4c14-8e39-c9c42385a88d",
+        "categoria": "Documentação",
+        "formularioPrincipal": false
+      },
+      "detected_at": "04/12/2026 16:57:21"
     }
   ],
-  "last_checked": "04/12/2026 08:19:34"
+  "last_checked": "04/12/2026 17:11:04"
 }
