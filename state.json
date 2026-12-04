@@ -42,8 +42,10 @@
     66490,
     64577,
     64576,
-    70979,
-    70978,
+    72265,
+    72266,
+    72267,
+    72268,
     70219,
     70220,
     70221,
@@ -65,22 +67,26 @@
     70747,
     64609,
     71407,
+    70978,
+    70979,
     70780
   ],
   "known_links": [
-    "5439de5d-28b8-49e0-b25a-f65b4713e457",
-    "182fe519-71c7-46f1-9e57-432e8a52381c",
-    "6b19de6d-a500-464e-94ca-136d3f723dac",
     "55f9e321-5369-4c75-a86f-016e21491ab0",
-    "50662cde-9dbf-4a42-b123-772a2d3b8039",
-    "bf43af71-a006-4a5e-a73c-255a2ffccc3b",
-    "a1c07a4e-736d-4c14-8e39-c9c42385a88d",
+    "5439de5d-28b8-49e0-b25a-f65b4713e457",
     "2003730f-a643-4598-a504-eb07a280564d",
-    "4e348e09-d89a-4104-8723-68b87afc00f8",
-    "512f04a7-12cc-4509-bdce-2341253ecd4e",
-    "a542ddbf-8915-4a5d-8074-843b02a2f1f4",
+    "https://link.avalia.org.br/open-link?resposta=12686&idRecurso=17097&concurso=619",
+    "a1c07a4e-736d-4c14-8e39-c9c42385a88d",
     "6e8b5492-ea7b-4979-a775-f4201b85e8aa",
-    "https://link.avalia.org.br/open-link?resposta=12686&idRecurso=17097&concurso=619"
+    "182fe519-71c7-46f1-9e57-432e8a52381c",
+    "21d1eb27-b8fc-47a4-95f6-d66920befbba",
+    "50662cde-9dbf-4a42-b123-772a2d3b8039",
+    "4e348e09-d89a-4104-8723-68b87afc00f8",
+    "6b19de6d-a500-464e-94ca-136d3f723dac",
+    "a542ddbf-8915-4a5d-8074-843b02a2f1f4",
+    "e051cce3-68b5-4f72-802f-1c5f0694d47a",
+    "512f04a7-12cc-4509-bdce-2341253ecd4e",
+    "bf43af71-a006-4a5e-a73c-255a2ffccc3b"
   ],
   "history": [
     {
@@ -433,7 +439,65 @@
         "formularioPrincipal": false
       },
       "detected_at": "04/12/2026 16:57:21"
+    },
+    {
+      "type": "publicacao",
+      "item": {
+        "id": 72268,
+        "nome": "04/12/2026 - Anexo Único do Edital de resultado preliminar do Exame Toxicológico - Especialista em Assistência Penitenciária - Concurso Público nº 002/2026",
+        "url": "https://arquivos-site.avalia.org.br/publicacoes/0f9cbc16-3c15-499a-b0b7-92fa6001ba2e.pdf"
+      },
+      "detected_at": "04/12/2026 23:38:58"
+    },
+    {
+      "type": "publicacao",
+      "item": {
+        "id": 72267,
+        "nome": "04/12/2026 - Edital de resultado preliminar do Exame Toxicológico - Especialista em Assistência Penitenciária - Concurso Público nº 002/2026",
+        "url": "https://arquivos-site.avalia.org.br/publicacoes/64ce6c70-c673-4af5-86ad-3e8c10cda7bf.pdf"
+      },
+      "detected_at": "04/12/2026 23:38:58"
+    },
+    {
+      "type": "publicacao",
+      "item": {
+        "id": 72266,
+        "nome": "04/12/2026 - Edital de resultado das solicitações de adaptação para o Teste De Aptidão Física - Concurso Público nº 002/2026",
+        "url": "https://arquivos-site.avalia.org.br/publicacoes/0ddf9f0c-c979-462b-935c-0de7824378dc.pdf"
+      },
+      "detected_at": "04/12/2026 23:38:58"
+    },
+    {
+      "type": "publicacao",
+      "item": {
+        "id": 72265,
+        "nome": "04/12/2026 - Edital de cumprimento Liminar - Convocação para o Teste de Aptidão Física - Concurso Público nº 002/2026",
+        "url": "https://arquivos-site.avalia.org.br/publicacoes/0b504cca-bbc1-44d3-9f95-1df5665ebb1d.pdf"
+      },
+      "detected_at": "04/12/2026 23:38:58"
+    },
+    {
+      "type": "link",
+      "item": {
+        "nome": "Boletim de resultado das solicitações de Adaptações para o TAF",
+        "url": "https://link.avalia.org.br/open-link?identificador=e051cce3-68b5-4f72-802f-1c5f0694d47a",
+        "identificador": "e051cce3-68b5-4f72-802f-1c5f0694d47a",
+        "categoria": null,
+        "formularioPrincipal": false
+      },
+      "detected_at": "04/12/2026 23:38:58"
+    },
+    {
+      "type": "link",
+      "item": {
+        "nome": "Boletim de Análise do Exame Toxicológico",
+        "url": "https://link.avalia.org.br/open-link?identificador=21d1eb27-b8fc-47a4-95f6-d66920befbba",
+        "identificador": "21d1eb27-b8fc-47a4-95f6-d66920befbba",
+        "categoria": null,
+        "formularioPrincipal": false
+      },
+      "detected_at": "04/12/2026 23:38:58"
     }
   ],
-  "last_checked": "04/12/2026 17:11:04"
+  "last_checked": "04/12/2026 23:52:20"
 }
