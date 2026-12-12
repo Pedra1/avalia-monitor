@@ -65,6 +65,7 @@
     70232,
     70233,
     70747,
+    72793,
     64609,
     71407,
     70978,
@@ -72,23 +73,23 @@
     70780
   ],
   "known_links": [
-    "https://link.avalia.org.br/open-link?resposta=12686&idRecurso=17097&concurso=619",
-    "a1c07a4e-736d-4c14-8e39-c9c42385a88d",
-    "21d1eb27-b8fc-47a4-95f6-d66920befbba",
+    "2003730f-a643-4598-a504-eb07a280564d",
+    "5439de5d-28b8-49e0-b25a-f65b4713e457",
     "https://link.avalia.org.br/open-link?resposta=0&idRecurso=18318&concurso=619",
-    "50662cde-9dbf-4a42-b123-772a2d3b8039",
+    "bf43af71-a006-4a5e-a73c-255a2ffccc3b",
     "55f9e321-5369-4c75-a86f-016e21491ab0",
-    "512f04a7-12cc-4509-bdce-2341253ecd4e",
+    "6b19de6d-a500-464e-94ca-136d3f723dac",
+    "https://link.avalia.org.br/open-link?resposta=12686&idRecurso=17097&concurso=619",
+    "a542ddbf-8915-4a5d-8074-843b02a2f1f4",
+    "182fe519-71c7-46f1-9e57-432e8a52381c",
+    "21d1eb27-b8fc-47a4-95f6-d66920befbba",
     "https://link.avalia.org.br/open-link?resposta=0&idRecurso=18319&concurso=619",
     "6e8b5492-ea7b-4979-a775-f4201b85e8aa",
-    "5439de5d-28b8-49e0-b25a-f65b4713e457",
-    "bf43af71-a006-4a5e-a73c-255a2ffccc3b",
-    "2003730f-a643-4598-a504-eb07a280564d",
-    "4e348e09-d89a-4104-8723-68b87afc00f8",
-    "6b19de6d-a500-464e-94ca-136d3f723dac",
     "e051cce3-68b5-4f72-802f-1c5f0694d47a",
-    "182fe519-71c7-46f1-9e57-432e8a52381c",
-    "a542ddbf-8915-4a5d-8074-843b02a2f1f4"
+    "a1c07a4e-736d-4c14-8e39-c9c42385a88d",
+    "4e348e09-d89a-4104-8723-68b87afc00f8",
+    "512f04a7-12cc-4509-bdce-2341253ecd4e",
+    "50662cde-9dbf-4a42-b123-772a2d3b8039"
   ],
   "history": [
     {
@@ -521,7 +522,16 @@
         "formularioPrincipal": false
       },
       "detected_at": "07/12/2026 10:09:42"
+    },
+    {
+      "type": "publicacao",
+      "item": {
+        "id": 72793,
+        "nome": "11/12/2026 - Nota Técnica - Locais de aplicação do Teste de Aptidão Física - Concurso Público nº 002/2026",
+        "url": "https://arquivos-site.avalia.org.br/publicacoes/ac080b81-2f23-4992-9315-c8c764b3e5a9.pdf"
+      },
+      "detected_at": "12/12/2026 09:55:57"
     }
   ],
-  "last_checked": "11/12/2026 18:54:54"
+  "last_checked": "12/12/2026 10:09:27"
 }
