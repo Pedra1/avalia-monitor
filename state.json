@@ -8,9 +8,11 @@
     68240,
     70417,
     68247,
+    72859,
+    72860,
+    70813,
     68635,
     68636,
-    70813,
     68637,
     68638,
     66853,
@@ -73,23 +75,25 @@
     70780
   ],
   "known_links": [
-    "6b19de6d-a500-464e-94ca-136d3f723dac",
-    "bf43af71-a006-4a5e-a73c-255a2ffccc3b",
-    "https://link.avalia.org.br/open-link?resposta=0&idRecurso=18318&concurso=619",
-    "55f9e321-5369-4c75-a86f-016e21491ab0",
-    "6e8b5492-ea7b-4979-a775-f4201b85e8aa",
     "https://link.avalia.org.br/open-link?resposta=0&idRecurso=18319&concurso=619",
-    "a1c07a4e-736d-4c14-8e39-c9c42385a88d",
-    "512f04a7-12cc-4509-bdce-2341253ecd4e",
-    "21d1eb27-b8fc-47a4-95f6-d66920befbba",
-    "50662cde-9dbf-4a42-b123-772a2d3b8039",
-    "e051cce3-68b5-4f72-802f-1c5f0694d47a",
-    "5439de5d-28b8-49e0-b25a-f65b4713e457",
-    "a542ddbf-8915-4a5d-8074-843b02a2f1f4",
-    "4e348e09-d89a-4104-8723-68b87afc00f8",
     "2003730f-a643-4598-a504-eb07a280564d",
+    "5439de5d-28b8-49e0-b25a-f65b4713e457",
+    "bf43af71-a006-4a5e-a73c-255a2ffccc3b",
+    "https://link.avalia.org.br/open-link?resposta=13610&idRecurso=18319&concurso=619",
+    "https://link.avalia.org.br/open-link?resposta=0&idRecurso=18318&concurso=619",
+    "512f04a7-12cc-4509-bdce-2341253ecd4e",
+    "6e8b5492-ea7b-4979-a775-f4201b85e8aa",
+    "4e348e09-d89a-4104-8723-68b87afc00f8",
+    "e051cce3-68b5-4f72-802f-1c5f0694d47a",
+    "a542ddbf-8915-4a5d-8074-843b02a2f1f4",
+    "182fe519-71c7-46f1-9e57-432e8a52381c",
+    "50662cde-9dbf-4a42-b123-772a2d3b8039",
+    "6b19de6d-a500-464e-94ca-136d3f723dac",
+    "a1c07a4e-736d-4c14-8e39-c9c42385a88d",
+    "d46c7b9d-0e71-4c7a-9b93-d6e3610ba9ed",
+    "21d1eb27-b8fc-47a4-95f6-d66920befbba",
     "https://link.avalia.org.br/open-link?resposta=12686&idRecurso=17097&concurso=619",
-    "182fe519-71c7-46f1-9e57-432e8a52381c"
+    "55f9e321-5369-4c75-a86f-016e21491ab0"
   ],
   "history": [
     {
@@ -531,7 +535,47 @@
         "url": "https://arquivos-site.avalia.org.br/publicacoes/ac080b81-2f23-4992-9315-c8c764b3e5a9.pdf"
       },
       "detected_at": "12/12/2026 09:55:57"
+    },
+    {
+      "type": "publicacao",
+      "item": {
+        "id": 72860,
+        "nome": "14/12/2026 - Edital de cumprimento Liminar - Convocação para o Teste de Aptidão Física - Concurso Público nº 002/2026",
+        "url": "https://arquivos-site.avalia.org.br/publicacoes/76747b9a-d50e-4e52-9993-8ed30f95831b.pdf"
+      },
+      "detected_at": "15/12/2026 00:10:44"
+    },
+    {
+      "type": "publicacao",
+      "item": {
+        "id": 72859,
+        "nome": "14/12/2026 - Edital de resultado das solicitações de adaptação para o Teste De Aptidão Física pós-recursos - Concurso Público nº 002/2026",
+        "url": "https://arquivos-site.avalia.org.br/publicacoes/4087a025-3fd5-44f4-b1e4-6a56a1648858.pdf"
+      },
+      "detected_at": "15/12/2026 00:10:44"
+    },
+    {
+      "type": "link",
+      "item": {
+        "nome": "CARTÃO DE INFORMAÇÃO DO CANDIDATO PARA O TESTE DE APTIDÃO FÍSICA",
+        "url": "https://link.avalia.org.br/open-link?identificador=d46c7b9d-0e71-4c7a-9b93-d6e3610ba9ed",
+        "identificador": "d46c7b9d-0e71-4c7a-9b93-d6e3610ba9ed",
+        "categoria": null,
+        "formularioPrincipal": false
+      },
+      "detected_at": "15/12/2026 00:10:44"
+    },
+    {
+      "type": "link",
+      "item": {
+        "nome": "Consultar resposta do recurso contra o resultado das solicitações de adaptação para o Teste de Aptidão Física",
+        "url": "https://link.avalia.org.br/open-link?resposta=13610&idRecurso=18319&concurso=619",
+        "identificador": "",
+        "categoria": null,
+        "formularioPrincipal": false
+      },
+      "detected_at": "15/12/2026 00:10:44"
     }
   ],
-  "last_checked": "14/12/2026 06:02:23"
+  "last_checked": "15/12/2026 00:24:14"
 }
