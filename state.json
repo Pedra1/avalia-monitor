@@ -1,49 +1,26 @@
 {
   "concurso_id": 619,
   "known_publicacoes": [
-    63751,
-    63752,
-    63753,
-    68239,
-    68240,
-    70417,
-    68247,
-    72859,
-    72860,
-    70813,
     68635,
     68636,
     68637,
     68638,
-    66853,
-    63784,
-    65705,
+    73255,
+    73256,
+    71209,
     71210,
     71211,
     71212,
-    71209,
     65071,
     65072,
     65073,
-    70450,
-    69559,
-    69560,
-    67513,
-    69561,
-    69563,
-    69562,
     68668,
     68669,
     68670,
     68671,
-    66494,
-    67777,
-    66493,
-    66492,
-    66491,
-    66490,
-    64577,
     64576,
+    64577,
+    73288,
     72265,
     72266,
     72267,
@@ -53,7 +30,6 @@
     70221,
     70222,
     70223,
-    70352,
     70224,
     70225,
     70226,
@@ -61,39 +37,69 @@
     70228,
     70229,
     70230,
-    67415,
-    67416,
     70231,
     70232,
     70233,
     70747,
     72793,
     64609,
+    73321,
+    73322,
+    70780,
+    68239,
+    68240,
+    68247,
+    72859,
+    72860,
+    70813,
+    65705,
+    67777,
+    70352,
     71407,
+    63751,
+    63752,
+    63753,
+    70417,
+    66853,
+    63784,
+    70450,
     70978,
     70979,
-    70780
+    67415,
+    67416,
+    69559,
+    69560,
+    69561,
+    69562,
+    69563,
+    66492,
+    66491,
+    66490,
+    67513,
+    66494,
+    66493
   ],
   "known_links": [
-    "21d1eb27-b8fc-47a4-95f6-d66920befbba",
-    "a542ddbf-8915-4a5d-8074-843b02a2f1f4",
-    "50662cde-9dbf-4a42-b123-772a2d3b8039",
-    "4e348e09-d89a-4104-8723-68b87afc00f8",
-    "https://link.avalia.org.br/open-link?resposta=0&idRecurso=18319&concurso=619",
-    "5439de5d-28b8-49e0-b25a-f65b4713e457",
-    "https://link.avalia.org.br/open-link?resposta=0&idRecurso=18318&concurso=619",
-    "a1c07a4e-736d-4c14-8e39-c9c42385a88d",
-    "bf43af71-a006-4a5e-a73c-255a2ffccc3b",
     "6b19de6d-a500-464e-94ca-136d3f723dac",
-    "55f9e321-5369-4c75-a86f-016e21491ab0",
-    "https://link.avalia.org.br/open-link?resposta=12686&idRecurso=17097&concurso=619",
-    "https://link.avalia.org.br/open-link?resposta=13610&idRecurso=18319&concurso=619",
-    "d46c7b9d-0e71-4c7a-9b93-d6e3610ba9ed",
-    "e051cce3-68b5-4f72-802f-1c5f0694d47a",
-    "512f04a7-12cc-4509-bdce-2341253ecd4e",
     "6e8b5492-ea7b-4979-a775-f4201b85e8aa",
+    "https://link.avalia.org.br/open-link?resposta=13676&idRecurso=18318&concurso=619",
+    "50662cde-9dbf-4a42-b123-772a2d3b8039",
+    "https://link.avalia.org.br/open-link?resposta=13610&idRecurso=18319&concurso=619",
+    "https://link.avalia.org.br/open-link?resposta=12686&idRecurso=17097&concurso=619",
     "2003730f-a643-4598-a504-eb07a280564d",
-    "182fe519-71c7-46f1-9e57-432e8a52381c"
+    "https://link.avalia.org.br/open-link?resposta=0&idRecurso=18318&concurso=619",
+    "4e348e09-d89a-4104-8723-68b87afc00f8",
+    "d46c7b9d-0e71-4c7a-9b93-d6e3610ba9ed",
+    "512f04a7-12cc-4509-bdce-2341253ecd4e",
+    "a542ddbf-8915-4a5d-8074-843b02a2f1f4",
+    "a1c07a4e-736d-4c14-8e39-c9c42385a88d",
+    "5439de5d-28b8-49e0-b25a-f65b4713e457",
+    "182fe519-71c7-46f1-9e57-432e8a52381c",
+    "bf43af71-a006-4a5e-a73c-255a2ffccc3b",
+    "e051cce3-68b5-4f72-802f-1c5f0694d47a",
+    "https://link.avalia.org.br/open-link?resposta=0&idRecurso=18319&concurso=619",
+    "55f9e321-5369-4c75-a86f-016e21491ab0",
+    "21d1eb27-b8fc-47a4-95f6-d66920befbba"
   ],
   "history": [
     {
@@ -575,7 +581,63 @@
         "formularioPrincipal": false
       },
       "detected_at": "15/12/2026 00:10:44"
+    },
+    {
+      "type": "publicacao",
+      "item": {
+        "id": 73322,
+        "nome": "17/12/2026 - Edital de cumprimento Liminar - Convocação para o Teste de Aptidão Física - Concurso Público nº 002/2026",
+        "url": "https://arquivos-site.avalia.org.br/publicacoes/5faaf08a-bded-4bd0-b427-a4c6cc38a9cf.pdf"
+      },
+      "detected_at": "17/12/2026 18:59:09"
+    },
+    {
+      "type": "publicacao",
+      "item": {
+        "id": 73321,
+        "nome": "17/12/2026 - Anexo Único do Edital de convocação para a Investigação Social - Especialista em Assistência Penitenciária - Concurso Público nº 002/2026",
+        "url": "https://arquivos-site.avalia.org.br/publicacoes/32b3273a-07c6-412c-b2da-2afa08b88239.pdf"
+      },
+      "detected_at": "17/12/2026 18:59:09"
+    },
+    {
+      "type": "publicacao",
+      "item": {
+        "id": 73288,
+        "nome": "17/12/2026 - Edital de convocação para a Investigação Social - Especialista em Assistência Penitenciária - Concurso Público nº 002/2026",
+        "url": "https://arquivos-site.avalia.org.br/publicacoes/c6f2d737-fff0-429c-89a5-97d3cb40b31a.pdf"
+      },
+      "detected_at": "17/12/2026 18:59:09"
+    },
+    {
+      "type": "publicacao",
+      "item": {
+        "id": 73256,
+        "nome": "17/12/2026 - Anexo Único do Edital de resultado do Exame Toxicológico pós-recursos - Especialista em Assistência Penitenciária - Concurso Público nº 002/2026",
+        "url": "https://arquivos-site.avalia.org.br/publicacoes/2a6cd364-01e9-4bb9-befc-913fde491283.pdf"
+      },
+      "detected_at": "17/12/2026 18:59:09"
+    },
+    {
+      "type": "publicacao",
+      "item": {
+        "id": 73255,
+        "nome": "17/12/2026 - Edital de resultado do Exame Toxicológico pós-recursos - Especialista em Assistência Penitenciária - Concurso Público nº 002/2026",
+        "url": "https://arquivos-site.avalia.org.br/publicacoes/9d99b030-09a7-48e2-a84d-5ed8b99f6678.pdf"
+      },
+      "detected_at": "17/12/2026 18:59:09"
+    },
+    {
+      "type": "link",
+      "item": {
+        "nome": "Consultar resposta do recurso contra o resultado do Exame Toxicológico",
+        "url": "https://link.avalia.org.br/open-link?resposta=13676&idRecurso=18318&concurso=619",
+        "identificador": "",
+        "categoria": null,
+        "formularioPrincipal": false
+      },
+      "detected_at": "17/12/2026 18:59:09"
     }
   ],
-  "last_checked": "17/12/2026 14:15:00"
+  "last_checked": "17/12/2026 19:12:47"
 }
