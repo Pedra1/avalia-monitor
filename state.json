@@ -85,27 +85,27 @@
     66493
   ],
   "known_links": [
-    "6b19de6d-a500-464e-94ca-136d3f723dac",
+    "a542ddbf-8915-4a5d-8074-843b02a2f1f4",
+    "https://link.avalia.org.br/open-link?resposta=0&idRecurso=18318&concurso=619",
+    "https://link.avalia.org.br/open-link?resposta=12686&idRecurso=17097&concurso=619",
+    "55f9e321-5369-4c75-a86f-016e21491ab0",
+    "e051cce3-68b5-4f72-802f-1c5f0694d47a",
+    "512f04a7-12cc-4509-bdce-2341253ecd4e",
+    "50662cde-9dbf-4a42-b123-772a2d3b8039",
+    "d46c7b9d-0e71-4c7a-9b93-d6e3610ba9ed",
+    "https://link.avalia.org.br/open-link?resposta=13676&idRecurso=18318&concurso=619",
+    "https://link.avalia.org.br/open-link?resposta=0&idRecurso=18319&concurso=619",
     "a1c07a4e-736d-4c14-8e39-c9c42385a88d",
-    "https://link.avalia.org.br/open-link?resposta=13610&idRecurso=18319&concurso=619",
-    "21d1eb27-b8fc-47a4-95f6-d66920befbba",
-    "2003730f-a643-4598-a504-eb07a280564d",
-    "bf43af71-a006-4a5e-a73c-255a2ffccc3b",
-    "182fe519-71c7-46f1-9e57-432e8a52381c",
     "5439de5d-28b8-49e0-b25a-f65b4713e457",
     "4c1c384e-d4c1-4563-a1f8-13199a02e742",
-    "https://link.avalia.org.br/open-link?resposta=13676&idRecurso=18318&concurso=619",
-    "50662cde-9dbf-4a42-b123-772a2d3b8039",
-    "https://link.avalia.org.br/open-link?resposta=0&idRecurso=18319&concurso=619",
-    "a542ddbf-8915-4a5d-8074-843b02a2f1f4",
-    "55f9e321-5369-4c75-a86f-016e21491ab0",
-    "d46c7b9d-0e71-4c7a-9b93-d6e3610ba9ed",
-    "https://link.avalia.org.br/open-link?resposta=0&idRecurso=18318&concurso=619",
-    "6e8b5492-ea7b-4979-a775-f4201b85e8aa",
-    "512f04a7-12cc-4509-bdce-2341253ecd4e",
+    "https://link.avalia.org.br/open-link?resposta=13610&idRecurso=18319&concurso=619",
     "4e348e09-d89a-4104-8723-68b87afc00f8",
-    "https://link.avalia.org.br/open-link?resposta=12686&idRecurso=17097&concurso=619",
-    "e051cce3-68b5-4f72-802f-1c5f0694d47a"
+    "2003730f-a643-4598-a504-eb07a280564d",
+    "182fe519-71c7-46f1-9e57-432e8a52381c",
+    "6e8b5492-ea7b-4979-a775-f4201b85e8aa",
+    "bf43af71-a006-4a5e-a73c-255a2ffccc3b",
+    "6b19de6d-a500-464e-94ca-136d3f723dac",
+    "21d1eb27-b8fc-47a4-95f6-d66920befbba"
   ],
   "history": [
     {
@@ -701,5 +701,5 @@
       "detected_at": "20/12/2026 14:49:54"
     }
   ],
-  "last_checked": "20/12/2026 22:25:51"
+  "last_checked": "21/12/2026 01:30:02"
 }
